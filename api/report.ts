@@ -1,7 +1,7 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { DummyDataSource } from '../src/data/dummy.ts';
-import { formatReport } from '../src/format.ts';
-import { computeReport } from '../src/metrics.ts';
+import { DummyDataSource } from '../src/data/dummy.js';
+import { formatReport } from '../src/format.js';
+import { computeReport } from '../src/metrics.js';
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 

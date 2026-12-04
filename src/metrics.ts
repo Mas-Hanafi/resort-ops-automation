@@ -1,5 +1,5 @@
-import { addDays, toWibDate } from './date.ts';
-import type { Booking, DailyReport } from './types.ts';
+import { addDays, toWibDate } from './date.js';
+import type { Booking, DailyReport } from './types.js';
 
 export { toWibDate };
 

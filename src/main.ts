@@ -1,8 +1,8 @@
 import { pathToFileURL } from 'node:url';
-import { DummyDataSource } from './data/dummy.ts';
-import { formatReport } from './format.ts';
-import { computeReport } from './metrics.ts';
-import { sendTelegram } from './telegram.ts';
+import { DummyDataSource } from './data/dummy.js';
+import { formatReport } from './format.js';
+import { computeReport } from './metrics.js';
+import { sendTelegram } from './telegram.js';
 
 const PROPERTY_NAME = 'Villa Senja';
 

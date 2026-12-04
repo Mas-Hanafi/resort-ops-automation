@@ -1,5 +1,5 @@
-import { addDays, toWibDate } from '../date.ts';
-import type { Booking, DataSource } from '../types.ts';
+import { addDays, toWibDate } from '../date.js';
+import type { Booking, DataSource } from '../types.js';
 
 const ROOM_COUNT = 24;
 const DAY_MS = 24 * 60 * 60 * 1000;
